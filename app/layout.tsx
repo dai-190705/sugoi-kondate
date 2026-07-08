@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import "./globals.css";
 import AppNav from "@/components/AppNav";
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -23,6 +24,7 @@ export default function RootLayout({
       <body className="min-h-screen bg-gray-50 flex flex-col">
         <AppNav />
         <main className="flex-1 pb-16 md:pb-0">{children}</main>
+        <Analytics />
       </body>
     </html>
   );
